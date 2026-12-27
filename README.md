@@ -135,7 +135,7 @@ Python · FastAPI · GeoPandas · SQLite
 
 Private-room Pong with server-owned physics and scores, plus real-client networking tests.
 
-[The code ↗](https://github.com/HarishKarthickS/pong-club) · [Demo ↗](https://pong-club-rho.vercel.app)
+[The code ↗](https://github.com/HarishKarthickS/pong-club) · [Demo ↗](https://pong-club-play.onrender.com)
 
 <sub>Rooms live in memory; hosting limitations are documented.</sub>
 
